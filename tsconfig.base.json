@@ -784,7 +784,7 @@
       "@deepseek-ai/dsh-working-directory": ["./packages/session/working-directory/src"],
       "@deepseek-ai/dsh-working-directory-context": ["./packages/context/working-directory-context/src"],
       "@deepseek-ai/dsh-workspace": ["./packages/workspace/workspace/src"],
-      "@deepseek-ai/dsh-workspace-changes": ["./packages/deliverables/workspace-changes/src"]
+      "@deepseek-ai/dsh-workspace-changes": ["./packages/deliverables/workspace-changes/src"],
       // END generated package aliases
       // G 并入批次 1-1（镜像手工追加；重跑 gen-tsconfig-paths 后并入生成区）
       "@deepseek-ai/dsh-assembly": ["./packages/assembly/assembly/src"],
